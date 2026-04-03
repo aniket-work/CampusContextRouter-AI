@@ -1,0 +1,37 @@
+[
+  {
+    "code": "LIB",
+    "name": "Central Library",
+    "zone": "academic_core",
+    "hours_profile": "extended",
+    "risk_notes": "Archives climate control monitored"
+  },
+  {
+    "code": "SCI-E",
+    "name": "East Science Complex",
+    "zone": "stem",
+    "hours_profile": "lab_heavy",
+    "risk_notes": "Fume hoods and cold rooms"
+  },
+  {
+    "code": "RES-N",
+    "name": "North Residence Quad",
+    "zone": "housing",
+    "hours_profile": "24h_staffed",
+    "risk_notes": "Quiet hours policy applies"
+  },
+  {
+    "code": "UNION",
+    "name": "Student Union",
+    "zone": "student_life",
+    "hours_profile": "events",
+    "risk_notes": "AV-heavy event spaces"
+  },
+  {
+    "code": "FIELD-H",
+    "name": "Athletics Field House",
+    "zone": "athletics",
+    "hours_profile": "seasonal",
+    "risk_notes": "Evening lighting for walkways"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pol_noise_001",
+    "topic": "noise",
+    "text": "Quiet hours in residence halls are 22:00 to 08:00 on weeknights. Power tools and amplified sound require facilities scheduling except for emergencies."
+  },
+  {
+    "id": "pol_lab_002",
+    "topic": "laboratory",
+    "text": "Chemical odor or fume hood failure must be escalated to Environmental Health and Safety before custodial closes a ticket."
+  },
+  {
+    "id": "pol_av_003",
+    "topic": "classroom_av",
+    "text": "Classroom projector and microphone issues during scheduled instruction are priority P1 if class is in session; otherwise P2 within one business day."
+  },
+  {
+    "id": "pol_access_004",
+    "topic": "accessibility",
+    "text": "Automatic door opener failures and elevator outages affecting academic buildings are treated as urgent accessibility risks."
+  },
+  {
+    "id": "pol_grounds_005",
+    "topic": "grounds",
+    "text": "Outdoor lighting outages near primary walkways are triaged for same-week repair; secondary paths are scheduled in the next grounds cycle."
+  },
+  {
+    "id": "pol_hvac_006",
+    "topic": "hvac",
+    "text": "HVAC loss in data or specimen storage rooms requires same-day assessment. General comfort complaints in offices are scheduled by zone batching."
+  },
+  {
+    "id": "pol_water_007",
+    "topic": "plumbing",
+    "text": "Active leaks or standing water in electrical rooms are emergency work orders and must not be closed by non-qualified staff."
+  },
+  {
+    "id": "pol_security_008",
+    "topic": "security",
+    "text": "Broken exterior locks or card reader failures at perimeter doors are escalated to campus public safety coordination in addition to physical plant."
+  }
+]
