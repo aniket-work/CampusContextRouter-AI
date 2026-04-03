@@ -4,7 +4,7 @@
 
 CampusContextRouter-AI is a small, inspectable Python proof of concept that models how I might stack three kinds of context before making a routing decision: retrieved policy snippets, building metadata, and lightweight session signals derived from the ticket text and clock. Nothing here is production software for a real university, and nothing here reflects work I did for an employer. It is a solo experiment meant to stay transparent and easy to audit.
 
-![Cover animation](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/REPLACE_SHA/images/title-animation.gif)
+![Cover animation](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/72d9319036156afea6f4230d9004509484313e62/images/title-animation.gif)
 
 ## Why this exists
 
@@ -18,21 +18,21 @@ Facilities intake queues often mix noisy student messages, lab safety language, 
 4. **A rule-assisted router** that maps the merged picture to a route bucket, priority band, and SLA hours.
 5. **Terminal-first reporting** via Rich tables plus a **matplotlib** bar chart of bucket counts under `output/`.
 
-![Title diagram](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/REPLACE_SHA/images/title_diagram.png)
+![Title diagram](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/72d9319036156afea6f4230d9004509484313e62/images/title_diagram.png)
 
 ## Architecture at a glance
 
 The pipeline keeps retrieval and routing separate: the index only ranks policy chunks; the router never mutates vectors. That separation made debugging easier while I iterated on the PoC.
 
-![Architecture](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/REPLACE_SHA/images/architecture_diagram.png)
+![Architecture](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/72d9319036156afea6f4230d9004509484313e62/images/architecture_diagram.png)
 
 ## Sequence
 
-![Sequence](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/REPLACE_SHA/images/sequence_diagram.png)
+![Sequence](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/72d9319036156afea6f4230d9004509484313e62/images/sequence_diagram.png)
 
 ## Workflow
 
-![Flow](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/REPLACE_SHA/images/flow_diagram.png)
+![Flow](https://raw.githubusercontent.com/aniket-work/CampusContextRouter-AI/72d9319036156afea6f4230d9004509484313e62/images/flow_diagram.png)
 
 ## Quick start
 
